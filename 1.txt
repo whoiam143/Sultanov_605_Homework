@@ -1,0 +1,10 @@
+git switch -c hw_2.1
+git switch -c hw_3.1
+
+git switch hw_2.1
+git switch -c hw_2.2
+
+git push -u origin hw_2.1
+git push -u origin hw_2.2
+git push -u origin hw_3.1
+
